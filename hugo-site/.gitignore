@@ -1,4 +1,0 @@
-# Generated at build time by buildscripts/generate-git-hashes.sh
-# (git_hashes.json: commits/tags/branches; github-repo.json: repo that owns the site commit)
-/static/git_hashes.json
-/static/github-repo.json
