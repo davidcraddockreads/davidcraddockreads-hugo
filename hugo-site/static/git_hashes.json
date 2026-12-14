@@ -1,10 +1,5 @@
 {
-    "theme": {
-        "commit": "67df7de",
-        "tag": ""
-    },
-    "site": {
-        "commit": "a5c8b92",
-        "tag": ""
-    }
+  "theme": {"commit": "d43da8e", "tag": "", "branch": "goodreads"},
+  "site": {"commit": "381c464", "tag": "", "branch": "main"},
+  "buildscripts": {"commit": "a24e7bd", "tag": "", "branch": "main"}
 }
