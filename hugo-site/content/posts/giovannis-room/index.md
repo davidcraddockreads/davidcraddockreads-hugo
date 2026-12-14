@@ -9,7 +9,7 @@ url: /giovannis-room
 
 **SPOILERS PRESENT**
 
-I read [Giovanni's Room by James Baldwin](https://en.wikipedia.org/wiki/Giovanni's_Room) in preperation for [Waterstones Deansgate's 'Required Reading' bookclub](https://www.waterstones.com/events/the-required-reading-book-club/manchester-deansgate-142155)
+I read [Giovanni's Room by James Baldwin](https://en.wikipedia.org/wiki/Giovanni's_Room) in preperation for [Waterstones Deansgate's](https://www.waterstones.com/events/search/shop/manchester-deansgate) 'Required Reading' bookclub.
 
 I bought the [Penguin Clothbound Classics version](https://www.amazon.co.uk/dp/0241718597)
 
@@ -17,11 +17,11 @@ This book was brilliant and affected me deeply. I did not know what it was reall
 
 Anyway.
 
-Reading through this book I felt a huge amount of empathy for the complex and difficult lives of people living as homosexuals in an era that was almost entirely unaccepting of homosexuality. The fear, the shame, the way they had to 'hide' their true feelings, to repress them, to pretend they do not exist, to hate them when they recognise them in themselves, to hate others before of how they make they themselves feel. How can any reasonable and decent person who has a heart NOT feel empathic and sympathetic towards such a cruel and harsh existence?
+Reading through this book I felt a huge amount of empathy for the complex and difficult lives of people living as homosexuals in an era that was almost entirely not accepting of homosexuality. The fear, the shame, the way they had to 'hide' their true feelings, to repress them, to pretend they do not exist, to hate them when they recognise them in themselves, to hate others before of how they make they themselves feel. How can any reasonable and decent person who has a heart NOT feel empathic and sympathetic towards such a cruel and harsh existence?
 
 So I think the real villain of the book is societies attitudes towards homosexuality, and the imprinted fear and shame that has so starkly affected the lead character, David.
 
-In a world where he was free of this internalised homophobia deeply impressed on him by society, and free of this twisted half-love half-hatred, and free to choose the person he wanted and love them in a unperverted genuine affectionate way, then Giovanni and David would have been happy together, and Giovanni wouldn't have ended up the way he was.
+In a world where he was free of this internalised homophobia deeply impressed on him by society, and free of this twisted half-love half-hatred, and free to choose the person he wanted and love them in a shameless and genuinely affectionate way, then Giovanni and David would have been happy together, and Giovanni wouldn't have ended up the way he was.
 
 In reading it, it has made me understand a lot more and be compassionate towards the secrecy and repressed pain that still exists, must exist, even today, in LGBT+ relationships, and which large swathes of society would simply not be aware of unless you have read such a powerful and intimate exposition of such a relationship as described in this book.
 
